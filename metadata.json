@@ -1,0 +1,5 @@
+{
+  "name": "Resizify Pro",
+  "description": "A modern, high-performance image resizing and compression tool featuring client-side processing, real-time preview, and multiple format support.",
+  "requestFramePermissions": []
+}
